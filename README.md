@@ -1,17 +1,22 @@
 # Copycat
 
-A local camera app with 20 animated cat reactions. The left window shows the cat, and the right window shows your camera, photo or video.
+Copycat matches your facial expressions and hand signs to **20 animated cat reactions**. It works offline in your browser with a webcam, photo or video.
+
+![Copycat detects a peace sign in a sample photo and shows a ginger kitten making the same sign.](docs/preview.png)
 
 ## Start
 
-1. Extract the ZIP if you downloaded the project archive.
-2. Open **Copycat.html** in a recent desktop version of Chrome or Edge. The file works on its own, with no server, installation or internet connection.
-3. Click **Start camera**. If the browser asks, allow camera access for this file.
-4. Look toward the camera and hold a pose. Start with one finger at your lips, an open mouth, or a 🤙 sign.
+1. [Download the project ZIP](https://github.com/Manideep9900/CopyCat/archive/refs/heads/main.zip) and extract it.
+2. Open **Copycat.html** in Chrome or Edge on your computer. The file works on its own, with no installation or server.
+3. Click **Start camera**, allow camera access and hold up a peace sign beside your face.
 
-**Open file** lets you try local photos and videos without using a webcam. You can also drop a file onto the camera panel. JPG, PNG, WebP and AVIF images are supported. MP4, MOV and WebM playback depends on the browser's codecs. Videos loop silently.
+**Try it without a webcam.** Click **Open file** and choose [peace-sign.png](docs/peace-sign.png) from the extracted `docs` folder. This is the AI-generated photo used in the preview above.
+
+You can also drop a photo or video onto the camera panel. Copycat supports JPG, PNG, WebP and AVIF images. MP4, MOV and WebM playback depends on the browser's codecs. Videos loop silently.
 
 ## What the cat copies
+
+![Five cat reactions, from left to right — Shhh, Tongue out, Call me, Rock on and Paws up.](docs/reactions.png)
 
 | Cat | What to do |
 |---|---|

@@ -1,0 +1,18 @@
+MediaPipe Tasks Vision 0.10.22-rc.20250304
+Copyright Google LLC. Distributed under the Apache License 2.0.
+https://www.npmjs.com/package/@mediapipe/tasks-vision/v/0.10.22-rc.20250304
+The JavaScript library, WebAssembly loader and SIMD binary are embedded unchanged.
+
+MediaPipe Face Landmarker and Hand Landmarker Full
+Google AI Edge / LiteRT Community. Apache License 2.0.
+https://huggingface.co/litert-community/MediaPipe-FaceLandmarker
+https://huggingface.co/litert-community/MediaPipe-HandLandmarker-Full
+https://developers.google.com/edge/mediapipe/solutions/vision/face_landmarker
+https://developers.google.com/edge/mediapipe/solutions/vision/hand_landmarker
+
+Nunito variable font, Latin, Fontsource 5.3.1
+Copyright 2014 The Nunito Project Authors. SIL Open Font License 1.1.
+https://fontsource.org/fonts/nunito
+
+The cat portraits were created for this project using OpenAI image generation.
+
